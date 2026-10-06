@@ -223,11 +223,11 @@ ESL_syndmused:
         #     pealkiri: 3. Eesti Segakooride Liidu laulupäev
         #     aeg: 23. mai
         #     asukoht: Lihula laululaval
-        -
-            path: ""
-            pealkiri: Eesti Segakooride Liidu XII lauljate suvekool
-            aeg: 14. - 16. august
-            asukoht: Haapsalus
+        # -
+        #     path: ""
+        #     pealkiri: Eesti Segakooride Liidu XII lauljate suvekool
+        #     aeg: 14. - 16. august
+        #     asukoht: Haapsalus
         -
             path: ""
             pealkiri: Eesti Segakooride Liidu advendikontsert
@@ -239,8 +239,13 @@ ESL_syndmused:
             aeg: 5. detsember
             asukoht: ""
 
-# liikmeskooride_syndmused:
-#     2026:
+liikmeskooride_syndmused:
+    2026:
+        -
+            path: /syndmused/2026/sajaga-edasi-avakontsert
+            pealkiri: Üle 100 aasta tegutsenud segakooride avakontsert sarjast "Sajaga edasi!"
+            aeg: 17. oktoober kell 17.00
+            asukoht: Nooruse majas (Roheline 1B, Pärnu)
         # -
         #     path: /syndmused/2026/raudam-kevadkontsert
         #     pealkiri: Kevadkontsert (SK Raudam)

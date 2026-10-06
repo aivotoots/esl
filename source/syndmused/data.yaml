@@ -664,6 +664,13 @@ syndmused:
                     16-08-2026
 
         -
+            path: /syndmused/2026/sajaga-edasi-avakontsert
+            pealkiri: Üle 100 aasta tegutsenud segakooride avakontsert sarjast \"Sajaga edasi!\"
+            kuup2evad:
+                -
+                    17-10-2026
+
+        -
             path: /hooaeg
             pealkiri: Eesti Segakooride Liidu advendikontsert
             kuup2evad:
