@@ -1,0 +1,12 @@
+path: /privacy
+title: Privacy
+privaatsus: |
+    The Estonian Mixed Choirs Association (ESL) uses a helper tool, "ESL desk mail gate", to manage its e-mail (eestisegakoorideliit@gmail.com) and Google Docs.
+
+    **What it does.** The tool reads the association's mailbox and documents, sorts mail with labels, and prepares reply drafts and documents. It never sends mail itself: a representative of the association reviews and sends every draft.
+
+    **Data it touches.** Mail and attachments sent to the association, and the association's Google Docs. The data stays in the association's Google account. The tool does not store or share it with third parties, and uses it only to manage the association's correspondence and documents.
+
+    **Access.** The owner of the association's Google account grants access and can revoke it at any time (Google Account security settings, "Third-party access").
+
+    **Contact.** eestisegakoorideliit@gmail.com
